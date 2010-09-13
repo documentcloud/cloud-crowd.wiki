@@ -1,4 +1,4 @@
-CloudCrowd is available as a Ruby Gem:
+These instructions will take you through installing and configuring CloudCrowd, creating the *central database*, launching the *central server* and a couple of *worker daemons*, running an example job to count all the words in Shakespeare, and watching and graphing the progress of all the above in an *Operations Center*. The first step is to install the Ruby Gem:
 
 <pre>
 sudo gem install cloud-crowd
