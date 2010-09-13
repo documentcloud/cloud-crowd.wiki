@@ -1,4 +1,4 @@
-<div style="float: right;">
+<div style="float: right; margin-right: 50px;">
 !http://jashkenas.s3.amazonaws.com/images/cloud_crowd_logo.png!
 </div>
 
