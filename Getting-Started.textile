@@ -24,7 +24,7 @@ Move into the configuration folder, and you'll find @config.yml@, @config.ru@, @
 crowd load_schema
 </pre>
 
-With the database ready, let's start a single instance of the central server. In production, you can use the @config.ru@ rackup file to launch the desired number of server instances, and hide them behind a load balancer as you would any other Rack application.
+With the database ready, let's start a single instance of the central server. In production, you can use the @config.ru@ rackup file to launch the desired number of server instances, and hide them behind a load balancer as you would any other Rack application. But for now we'll just use @crowd@ to launch one.
 
 <pre>
 crowd server
