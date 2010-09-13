@@ -1,4 +1,4 @@
-CloudCrowd is available as a Ruby Gem. The first step is to install it:
+CloudCrowd is available as a Ruby Gem:
 
 <pre>
 sudo gem install cloud-crowd
@@ -22,6 +22,14 @@ With the database ready, let's start a single instance of the central server. In
 crowd server
 </pre>
 
-Visit the URL that you configured for the central server (@localhost:9173@ by default), and you should see an empty queue, with no active jobs, and no running worker daemons. As you launch workers and start jobs, they'll show up on the screen.
+Visit the URL that you configured for the central server (@localhost:9173@ by default), and you should see the Operations Center showing an empty queue with no active jobs, and no running worker daemons. As you launch workers and start jobs, they'll show up on the screen.
 
 !http://jashkenas.s3.amazonaws.com/images/cloud_crowd_empty.png!
+
+Let's start 5 worker daemons. CloudCrowd uses the *Daemons* gem internally to manage the workers, and the @crowd@ executable responds to all the same commands as the Daemons gem (start, stop, run, status, restart).
+
+<pre>
+crowd workers start -n 5
+</pre>
+
+You should see the workers come online in the Operations Center. They're identified by their process ID and the hostname of the server they're running on, should you have the need to go investigate a particular worker. On each machine, all messages logged by a particular worker are similarly tagged with the process ID. Let's try an example job that uses one of the built in actions. 
