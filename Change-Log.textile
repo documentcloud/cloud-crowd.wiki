@@ -1,6 +1,6 @@
 h3. Version 0.2.9
 
-* Added CloudCrowd.server? and CloudCrowd.node? methods, so that action
+* Added @CloudCrowd.server?@ and @CloudCrowd.node?@ methods, so that action
   dependencies can more easily be required only in the node.
 
 h3. Version 0.2.8
