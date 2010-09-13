@@ -1,6 +1,6 @@
 h3. Version 0.3.0
 
-* Fixed a bug where passing Arrays as @inputs@ to an action would cause the 
+* Fixed a bug where passing arrays as @inputs@ to an action would cause the 
   arrays to be flattened.
 
 h3. Version 0.2.9
