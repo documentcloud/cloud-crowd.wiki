@@ -2,7 +2,7 @@ A brief list of things it would be nice to see contributed to CloudCrowd:
 
 * A Job Creation UI for the *Operations Center* ... pick your action, add inputs and options, and you're off to the races.
 * More unit and acceptance tests.
-* Additional storage backends for the AssetStore, besides *s3* and *filesystem*. *Database* and *memcache* backends seem like they would be interesting options.
+* Additional storage backends for the AssetStore, besides *s3* and *filesystem*. *Database* and *memcache* and *webdav* backends seem like they would be interesting options.
 * Some performance tests and benchmarks, to see what the expected throughput looks like at different levels.
 * It would be nice to take a look at *Grand Central Dispatch* for ideas on how to efficiently manage workers and job queues.
 * A UI for changing the @max_workers@ setting for each Node, via the *Operations Center*.
