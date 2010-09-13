@@ -10,4 +10,4 @@ custom actions. To get started, use @crowd@ to unpack an example configuration d
 
 <pre>
 crowd install path/to/configuration
-<pre>
+</pre>
