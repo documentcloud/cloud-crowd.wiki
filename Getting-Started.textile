@@ -53,5 +53,5 @@ irb(main)> CloudCrowd::Job.last.time_taken
 irb(main)> JSON.parse CloudCrowd::Job.last.outputs
 => [532047]
 
-# And there's the merged result for the total word count.
+# And that's the merged result for the total word count.
 </pre>
