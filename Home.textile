@@ -25,7 +25,7 @@ sudo gem install cloud-crowd
 
 [[Wish List]]
 
-[[Change Log]]]
+[[Change Log]]
 
 "RDoc":http://rdoc.info/projects/documentcloud/cloud-crowd
 
