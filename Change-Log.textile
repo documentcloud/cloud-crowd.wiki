@@ -1,3 +1,16 @@
+h3. Version 0.5.0
+
+* Improved distribution of work units to nodes that are intended to process disjoint sets of actions.
+* Configuration files are now passed through ERB before being used, so that they can be better customized.
+* You can now tag CloudCrowd nodes by passing "--tag" when turning them on. Tags are displayed in the Operations Center.
+* Net::HTTP is now used instead of curl to download files.
+
+h3. Version 0.4.1
+
+* Making the canonical identifier for nodes the `host:port`, so that it's
+possible (although still undesirable) to have multiple nodes running different
+actions on the same physical machine.
+
 h3. Version 0.4.0
 
 * Updated the Operations Center UI for workflows with large numbers of jobs -- individual jobs are no longer displayed, only aggregate counts. There's a link to grab a quick tail of the last 100 lines of your server log, for debugging.
