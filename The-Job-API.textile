@@ -46,12 +46,12 @@ Here's an example of the final JSON representation of a completed job:
 
 <pre>
 {
-	"id" : 11,
-	"status" : "succeeded",
-	"time_taken" : 62.3368,
-	"percent_complete" : 100,
-	"work_units" : 0,
-	"color" : "2652dc",
-	"outputs" : ["http://s3.amazonaws.com/process_pdfs/job_11/unit_94/pdfs.tar"]
+  "id" : 11,
+  "status" : "succeeded",
+  "time_taken" : 62.3368,
+  "percent_complete" : 100,
+  "work_units" : 0,
+  "color" : "2652dc",
+  "outputs" : ["http://s3.amazonaws.com/process_pdfs/job_11/unit_94/pdfs.tar"]
 }
 </pre>
