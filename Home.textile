@@ -15,7 +15,7 @@ sudo gem install cloud-crowd
 
 [[CloudCrowd Architecture]]
 
-[[MapReduce 101]]
+[[The Configuration Folder]]
 
 [[Gallery of Actions]]
 
