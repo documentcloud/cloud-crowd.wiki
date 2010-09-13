@@ -1,4 +1,4 @@
-CloudCrowd is intended to make distributed processing easy for Ruby programmers. Some jobs that would be suitable for CloudCrowd are:
+CloudCrowd is intended to make distributed processing easy for Ruby programmers. Some jobs that would be appropriate for CloudCrowd are:
 
 * Generating or resizing images.
 * Running text extraction or OCR on PDFs.
