@@ -22,9 +22,9 @@ With the database ready, let's start a single instance of the central server. In
 crowd server
 </pre>
 
-Visit the URL that you configured for the central server (@localhost:9173@ by default), and you should see the Operations Center showing an empty queue with no active jobs, and no running worker daemons. As you launch workers and start jobs, they'll show up on the screen.
+Visit the URL that you configured for the central server (@localhost:9173@ by default), and you should see the Operations Center showing an empty queue with no active jobs, and no running worker daemons. As you launch workers and start jobs, they'll show up on the screen. Here's what the Operations Center looks like in the middle of running a series of quick jobs:
 
-!http://jashkenas.s3.amazonaws.com/images/cloud_crowd_empty.png!
+!http://jashkenas.s3.amazonaws.com/images/cloud_crowd/operations_center.jpg!
 
 Let's start 5 worker daemons. CloudCrowd uses the *Daemons* gem internally to manage the workers, and the @crowd@ executable responds to all the same commands as the Daemons gem (start, stop, run, status, restart).
 
