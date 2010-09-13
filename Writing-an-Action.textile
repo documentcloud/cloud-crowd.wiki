@@ -1,1 +1,5 @@
+Writing a @CloudCrowd::Action@, and installing it into the @actions@ folder is all that you need to do to get CloudCrowd to run your own custom jobs. All that an action needs to do is define a @process@ method that runs the parallel part of the computation. Optionally, actions may define a @split@ method, which runs before @process@, and splits up a single input into multiple ones to be processed in parallel. All of the inputs to a job are already being run in parallel, so defining a @split@ method simply multiplies the potential parallelism of your job by a certain factor. Actions may also define a @merge@ method, which can derive a single output from all of the results. 
+
+An example of an action which employs all three stages is the *process_pdfs* default action. It splits a single PDF input into smaller 10-page chunks, processes each page in each chunk into a series of scaled images, as well as extracting the full text for that page, and then, when complete, merges all of the resulting files back together into a zipped-up directory, ready for download and import.
+
 !http://jashkenas.s3.amazonaws.com/images/cloud_crowd/process_pdfs.png!
