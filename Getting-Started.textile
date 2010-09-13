@@ -32,4 +32,4 @@ Let's start 5 worker daemons. CloudCrowd uses the *Daemons* gem internally to ma
 crowd workers start -n 5
 </pre>
 
-You should see the workers come online in the Operations Center. They're identified by their process ID and the hostname of the server they're running on, should you have the need to go investigate a particular worker. On each machine, all messages logged by a particular worker are similarly tagged with the process ID. Let's try an example job that uses one of the built in actions. 
+You should see the workers come online in the *Operations Center*. They're identified by their process ID and the hostname of the server they're running on, should you have the need to go investigate a particular worker. On each machine, all messages logged by a particular worker are similarly tagged with the process ID. Let's try an example job that uses one of the built in actions. 
