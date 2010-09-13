@@ -7,6 +7,8 @@ A brief list of things it would be nice to see contributed to CloudCrowd:
 * It would be nice to take a look at *Grand Central Dispatch* for ideas on how to efficiently manage workers and job queues.
 * A UI for changing the @max_workers@ setting for each Node, via the *Operations Center*.
 
+<div style="color:#777; margin-top: 40px;">
+
 h3. Completed Wishes:
 
 * _It would be great to add more conditions (in addition to @max_workers@), to limit the number of Workers that can be run on a node. @max_memory@, @max_cpu@, and @max_load@ seem particularly promising. The node would be considered busy if it hit any of those limits._
@@ -20,3 +22,5 @@ h3. Discarded Wishes:
 
 * _We should also at least consider a queue-per-worker / *work-stealing* setup._
   -- Work-stealing would only make sense for CloudCrowd if a particular node had a backed-up queue. That's currently not the case. Any work units that a node receives begin execution immediately.
+
+</div>
