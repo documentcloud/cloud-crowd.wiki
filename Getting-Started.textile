@@ -4,7 +4,7 @@ CloudCrowd is available as a Ruby Gem:
 sudo gem install cloud-crowd
 </pre>
 
-All of the CloudCrowd commands can be used through the @crowd@ executable, which is installed alongside the gem. Try typing @crowd --help@ to get a brief overview of the available options. For every machine that you'd like to make part of a CloudCrowd cluster, you'll need to install a CloudCrowd *configuration folder*, which includes YAML configuration files for your workers and central database, and all of your custom actions. To get started, use @crowd@ to unpack an example configuration folder:
+All of the CloudCrowd commands can be used through the @crowd@ executable, which is installed alongside the gem. Try typing @crowd --help@ to get a brief overview of the available options. For every machine that you'd like to make part of a CloudCrowd cluster, you'll need to install a CloudCrowd *configuration folder*, which includes YAML configuration files for your workers and central database, and all of your *custom actions*. To get started, use @crowd@ to unpack an example configuration folder:
 
 <pre>
 crowd install path/to/config
