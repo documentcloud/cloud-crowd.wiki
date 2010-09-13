@@ -1,3 +1,8 @@
+h3. Version 0.3.0
+
+* Fixed a bug where passing Arrays as @inputs@ to an action would cause the 
+  arrays to be flattened.
+
 h3. Version 0.2.9
 
 * Added @CloudCrowd.server?@ and @CloudCrowd.node?@ methods, so that action
