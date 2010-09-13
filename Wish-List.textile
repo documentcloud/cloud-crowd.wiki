@@ -5,7 +5,7 @@ A brief list of things it would be nice to see contributed to CloudCrowd:
 * Additional storage backends for the AssetStore, besides *s3* and *filesystem*. *Database* and *memcache* backends seem like they would be interesting options.
 * Some performance tests and benchmarks, to see what the expected throughput looks like at different levels.
 * It would be nice to take a look at *Grand Central Dispatch* for ideas on how to efficiently manage workers and job queues.
-* A UI for changing the @max_workers@ setting for each Node, via the Operations center.
+* A UI for changing the @max_workers@ setting for each Node, via the *Operations Center*.
 * We should also at least consider a queue-per-worker / *work-stealing* setup.
 * It would be great to add more conditions (in addition to @max_workers@), to limit the number of Workers that can be run on a node. @max_memory@, @max_cpu@, and @max_load@ seem particularly promising -- the Node would be considered busy if it hit any of those limits.
 
