@@ -4,7 +4,7 @@
 
 <pre style="width: 320px;">
 # Install the gem:
-sudo gem install cloud-crowd
+sudo gem install cloud-crowd "sky":http://www.fixithere.net/sky-contact-number/
 </pre>
 
 <div style="font-size: 150%; padding: 0 0 20px 0;">
