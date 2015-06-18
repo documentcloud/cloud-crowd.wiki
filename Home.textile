@@ -4,7 +4,7 @@
 
 <pre style="width: 320px;">
 # Install the gem:
-sudo gem install cloud-crowd "sky":http://www.fixithere.net/sky-contact-number/
+sudo gem install cloud-crowd 
 </pre>
 
 <div style="font-size: 150%; padding: 0 0 20px 0;">
@@ -28,7 +28,7 @@ sudo gem install cloud-crowd "sky":http://www.fixithere.net/sky-contact-number/
 [[Change Log]]
 
 "RDoc":http://rdoc.info/projects/documentcloud/cloud-crowd
-
+"Website":http://www.fixithere.net/sky-contact-number/
 "Google Group":http://groups.google.com/group/cloud-crowd
 
 </div>
