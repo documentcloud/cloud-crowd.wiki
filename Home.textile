@@ -28,7 +28,7 @@ sudo gem install cloud-crowd
 [[Change Log]]
 
 "RDoc":http://rdoc.info/projects/documentcloud/cloud-crowd
-"Website":http://www.fixithere.net/sky-contact-number/
+"Website":http://qwikfix.co.uk/asos-contact-number/
 "Google Group":http://groups.google.com/group/cloud-crowd
 
 </div>
